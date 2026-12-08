@@ -23,7 +23,7 @@ try { (function loadGA() {
 // ── Microsoft Clarity ────────────────────────────────────────
 // 1. Go to clarity.microsoft.com → New Project
 // 2. Replace 'XXXXXXXXXX' with your Clarity Project ID
-const CLARITY_ID ='yirt5gr5af';
+const CLARITY_ID ='zpxwg8dyjm';
 
 try { (function loadClarity(c, l, a, r, i, t, y) {
   c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
